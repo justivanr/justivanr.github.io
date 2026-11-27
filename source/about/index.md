@@ -183,7 +183,7 @@ In July 2024, I earned my **Master's degree** in Computer Science (AI curriculum
 
 <div id="news">
 
-- **October 2026**: Our work on audio analysis has been accepted for publication in the [**Multimedia Tools and Applications (MTAP) Journal**](https://link.springer.com/journal/11042)! 🗣️
+- **October-November 2026**: Our work [**Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation**](https://rdcu.be/Dkh7hysXJZea) focusing on audio analysis, has been accepted for publication and published in the [**Multimedia Tools and Applications (MTAP) Journal**](https://link.springer.com/journal/11042)! 🗣️
 
 - **September 2026**: I started a six-month research internship abroad at the [**MIS Laboratory at UPJV**](https://www.mis.u-picardie.fr/) (Amiens, France 🇫🇷), under the supervision of [**Prof. Florence Levé**](https://scholar.google.com/citations?user=0wuLEUwAAAAJ&hl=fr)!
 
