@@ -4,25 +4,6 @@
   
   
   <entry>
-    <title>🗣️ Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation ♥️</title>
-    <link href="/unsupervised_emotion_discovery/"/>
-    <url>/unsupervised_emotion_discovery/</url>
-    
-    <content type="html"><![CDATA[<p>Speech emotion recognition is a key task in affective computing and multimedia analysis.However, most existing systems rely on supervised learning with predefined emotion cat-egories and labeled data, making them unsuitable for long-form, real-world conversationswhere emotional states evolve over time and manual annotation is costly or impractical.In this work, we propose an unsupervised framework for emotion analysis in extendedspoken interactions. The method integrates speaker diarization, acoustic feature extractionvia a fine-tuned Wav2Vec2 model, and clustering techniques to automatically uncoverlatent emotional patterns without the need for labeled datasets. A distinctive contributionof our approach is the use of Large Language Models to interpret the resulting clusters,generating context-aware, human-readable descriptions that go beyond discrete emotiontags. We evaluate the system on multi-speaker conversations across diverse topics, com-paring three analysis strategies: audio-only, text-only, and a hybrid approach that com-bines acoustic and linguistic cues. Results show that the hybrid method yields the mostcoherent and interpretable emotional analyses, preserving contextual consistency and sup-porting fine-grained affective interpretations. The proposed framework offers a scalable,domain-adaptable solution for emotion-rich speech analysis, opening new opportunities incustomer service, media monitoring, and empathic human-computer interaction.</p><p><img src="/../img/unsupervised_emotion_discovery_architecture.png"></p>]]></content>
-    
-    
-    <categories>
-      
-      <category>Multimedia, Audio Analysis, MLLMs, Multimodal Deep Learning</category>
-      
-    </categories>
-    
-    
-  </entry>
-  
-  
-  
-  <entry>
     <title>🎨 Art2Mus: Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment 🎶</title>
     <link href="/art2mus_large/"/>
     <url>/art2mus_large/</url>
@@ -33,6 +14,25 @@
     <categories>
       
       <category>Generative AI, Conditioned Music Generation, Multimodal Deep Learning</category>
+      
+    </categories>
+    
+    
+  </entry>
+  
+  
+  
+  <entry>
+    <title>🗣️ Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation ♥️</title>
+    <link href="/unsupervised_emotion_discovery/"/>
+    <url>/unsupervised_emotion_discovery/</url>
+    
+    <content type="html"><![CDATA[<p>Speech emotion recognition is a key task in affective computing and multimedia analysis.However, most existing systems rely on supervised learning with predefined emotion cat-egories and labeled data, making them unsuitable for long-form, real-world conversationswhere emotional states evolve over time and manual annotation is costly or impractical.In this work, we propose an unsupervised framework for emotion analysis in extendedspoken interactions. The method integrates speaker diarization, acoustic feature extractionvia a fine-tuned Wav2Vec2 model, and clustering techniques to automatically uncoverlatent emotional patterns without the need for labeled datasets. A distinctive contributionof our approach is the use of Large Language Models to interpret the resulting clusters,generating context-aware, human-readable descriptions that go beyond discrete emotiontags. We evaluate the system on multi-speaker conversations across diverse topics, com-paring three analysis strategies: audio-only, text-only, and a hybrid approach that com-bines acoustic and linguistic cues. Results show that the hybrid method yields the mostcoherent and interpretable emotional analyses, preserving contextual consistency and sup-porting fine-grained affective interpretations. The proposed framework offers a scalable,domain-adaptable solution for emotion-rich speech analysis, opening new opportunities incustomer service, media monitoring, and empathic human-computer interaction.</p><p><img src="/../img/unsupervised_emotion_discovery_architecture.png"></p>]]></content>
+    
+    
+    <categories>
+      
+      <category>Multimedia, Audio Analysis, MLLMs, Multimodal Deep Learning</category>
       
     </categories>
     
