@@ -183,6 +183,8 @@ In July 2024, I earned my **Master's degree** in Computer Science (AI curriculum
 
 <div id="news">
 
+- **December 2026**: Our work [**Art2Mus: Artwork-to-Music Generation via Visual Conditioning and Large-Scale Cross-Modal Alignment**](https://doi.org/10.1145/3872438) was accepted for publication in the [**ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM) Journal**](https://dl.acm.org/journal/tomm)! 🎨🎶
+
 - **October-November 2026**: Our work [**Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation**](https://rdcu.be/Dkh7hysXJZea) focusing on audio analysis, has been accepted for publication and published in the [**Multimedia Tools and Applications (MTAP) Journal**](https://link.springer.com/journal/11042)! 🗣️
 
 - **September 2026**: I started a six-month research internship abroad at the [**MIS Laboratory at UPJV**](https://www.mis.u-picardie.fr/) (Amiens, France 🇫🇷), under the supervision of [**Prof. Florence Levé**](https://scholar.google.com/citations?user=0wuLEUwAAAAJ&hl=fr)!
