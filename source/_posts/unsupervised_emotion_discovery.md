@@ -2,6 +2,7 @@
 title: "🗣️ Unsupervised Emotion Pattern Discovery in Long-Form Speech via Acoustic Clustering and Language Model Interpretation ♥️"
 author: "Francesco Manco and Ivan Rinaldi and Roberto Anglani and Eufemia Lella and Giovanna Castellano and Gennaro Vessio"
 journal: "Multimedia Tools and Applications (MTAP)"
+short_journal: "MTAP"
 paper_url: https://doi.org/10.1007/s11042-026-21994-0
 # arxiv_pdf:
 repo: https://github.com/justivanr/unsupervised_emotion_discovery
